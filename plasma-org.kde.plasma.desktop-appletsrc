@@ -24,11 +24,13 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][1][ConfigDialog]
-DialogHeight=1252
+DialogHeight=1039
 DialogWidth=1024
 
 [Containments][1][Wallpaper][org.kde.image][General]
-Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/
+DarkLightScheduleState=AAAAAQAAAAgAAAGhEMNYQAAAAAAAAAGhD5U4gAAAAaEPliLgAAAAAQAAAaER8XgAAAABoRHyYmAAAAGhFem0QAAAAAAAAAGhFLuUgAAAAaEUvH7gAAAAAQAAAaEXF9QAAAABoRcYvmAAAAGhGxAQQAAAAAAAAAGhGeHwgAAAAaEZ4trgAAAAAQAAAaEcPjAAAAABoRw/GmAAAAGhIDZsQAAAAAAAAAGhHwhMgAAAAaEfCTbgAAAAAQAAAaEhZIwAAAABoSFldmAAAAGhJVzIQAAAAAAAAAGhJC6ogAAAAaEkL5LgAAAAAQAAAaEmiugAAAABoSaL0mAAAAGhKoMkQAAAAAAAAAGhKVUEgAAAAaEpVe7gAAAAAQAAAaErsUQAAAABoSuyLmAAAAGhL6mAQAAAAAAAAAGhLntggAAAAaEufErgAAAAAQAAAaEw16AAAAABoTDYimAAAAGhNM/cQAAAAAAAAAGhM6G8gAAAAaEzoqbgAAAAAQAAAaE1/fwAAAABoTX+5mA=
+DynamicMode=1
+Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [Containments][2]
@@ -158,10 +160,9 @@ popupHeight=567
 popupWidth=588
 
 [Containments][2][Applets][55][Configuration][General]
-cursorPosition=1056
+cursorPosition=1158
 fontSize=10
 noteId=6bfc5128-7e1f-4599-bee0-fe85397716
-scrollY=7866
 
 [Containments][2][Applets][56]
 immutability=1
@@ -172,10 +173,10 @@ popupHeight=567
 popupWidth=587
 
 [Containments][2][Applets][56][Configuration][General]
-cursorPosition=208
+cursorPosition=2175
 fontSize=10
 noteId=3db94cd1-414d-4623-ba17-635ed8f716
-scrollY=1530
+scrollY=1435
 
 [Containments][2][Applets][58]
 immutability=1
@@ -383,7 +384,9 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][30][Wallpaper][org.kde.image][General]
-Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/
+DarkLightScheduleState=AAAAAQAAAAgAAAGhEMNYQAAAAAAAAAGhD5U4gAAAAaEPliLgAAAAAQAAAaER8XgAAAABoRHyYmAAAAGhFem0QAAAAAAAAAGhFLuUgAAAAaEUvH7gAAAAAQAAAaEXF9QAAAABoRcYvmAAAAGhGxAQQAAAAAAAAAGhGeHwgAAAAaEZ4trgAAAAAQAAAaEcPjAAAAABoRw/GmAAAAGhIDZsQAAAAAAAAAGhHwhMgAAAAaEfCTbgAAAAAQAAAaEhZIwAAAABoSFldmAAAAGhJVzIQAAAAAAAAAGhJC6ogAAAAaEkL5LgAAAAAQAAAaEmiugAAAABoSaL0mAAAAGhKoMkQAAAAAAAAAGhKVUEgAAAAaEpVe7gAAAAAQAAAaErsUQAAAABoSuyLmAAAAGhL6mAQAAAAAAAAAGhLntggAAAAaEufErgAAAAAQAAAaEw16AAAAABoTDYimAAAAGhNM/cQAAAAAAAAAGhM6G8gAAAAaEzoqbgAAAAAQAAAaE1/fwAAAABoTX+5mA=
+DynamicMode=1
+Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [Containments][31]
@@ -402,7 +405,8 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][31][Wallpaper][org.kde.image][General]
-Image=file:///nix/store/982amdvgy4y9pbl5gfq2igvk71z4r2xm-breeze-6.5.6/share/wallpapers/Next/
+DynamicMode=1
+Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [ScreenMapping]
