@@ -28,7 +28,7 @@ DialogHeight=1039
 DialogWidth=1024
 
 [Containments][1][Wallpaper][org.kde.image][General]
-DarkLightScheduleState=AAAAAQAAAAgAAAGhEMNYQAAAAAAAAAGhD5U4gAAAAaEPliLgAAAAAQAAAaER8XgAAAABoRHyYmAAAAGhFem0QAAAAAAAAAGhFLuUgAAAAaEUvH7gAAAAAQAAAaEXF9QAAAABoRcYvmAAAAGhGxAQQAAAAAAAAAGhGeHwgAAAAaEZ4trgAAAAAQAAAaEcPjAAAAABoRw/GmAAAAGhIDZsQAAAAAAAAAGhHwhMgAAAAaEfCTbgAAAAAQAAAaEhZIwAAAABoSFldmAAAAGhJVzIQAAAAAAAAAGhJC6ogAAAAaEkL5LgAAAAAQAAAaEmiugAAAABoSaL0mAAAAGhKoMkQAAAAAAAAAGhKVUEgAAAAaEpVe7gAAAAAQAAAaErsUQAAAABoSuyLmAAAAGhL6mAQAAAAAAAAAGhLntggAAAAaEufErgAAAAAQAAAaEw16AAAAABoTDYimAAAAGhNM/cQAAAAAAAAAGhM6G8gAAAAaEzoqbgAAAAAQAAAaE1/fwAAAABoTX+5mA=
+DarkLightScheduleState=AAAAAQAAAAgAAAGhYykYQAAAAAAAAAGhYfr4gAAAAaFh++LgAAAAAQAAAaFkVzgAAAABoWRYImAAAAGhaE90QAAAAAAAAAGhZyFUgAAAAaFnIj7gAAAAAQAAAaFpfZQAAAABoWl+fmAAAAGhbXXQQAAAAAAAAAGhbEewgAAAAaFsSJrgAAAAAQAAAaFuo/AAAAABoW6k2mAAAAGhctMawAAAAAAAAAGhcaT7AAAAAaFxpeVgAAAAAQAAAaF0ATqAAAABoXQCJOAAAAGhd/l2wAAAAAAAAAGhdstXAAAAAaF2zEFgAAAAAQAAAaF5J5aAAAABoXkogOAAAAGhfR/SwAAAAAAAAAGhe/GzAAAAAaF78p1gAAAAAQAAAaF+TfKAAAABoX5O3OAAAAGhgkYuwAAAAAAAAAGhgRgPAAAAAaGBGPlgAAAAAQAAAaGDdE6AAAABoYN1OOAAAAGhh2yKwAAAAAAAAAGhhj5rAAAAAaGGP1VgAAAAAQAAAaGImqqAAAABoYiblOA=
 DynamicMode=1
 Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
@@ -160,9 +160,10 @@ popupHeight=567
 popupWidth=588
 
 [Containments][2][Applets][55][Configuration][General]
-cursorPosition=1158
+cursorPosition=626
 fontSize=10
 noteId=6bfc5128-7e1f-4599-bee0-fe85397716
+scrollY=4752
 
 [Containments][2][Applets][56]
 immutability=1
@@ -173,10 +174,9 @@ popupHeight=567
 popupWidth=587
 
 [Containments][2][Applets][56][Configuration][General]
-cursorPosition=2175
+cursorPosition=107
 fontSize=10
 noteId=3db94cd1-414d-4623-ba17-635ed8f716
-scrollY=1435
 
 [Containments][2][Applets][58]
 immutability=1
@@ -285,8 +285,8 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][2][Applets][7][Applets][16][Configuration][WeatherStation]
-placeDisplayName=Lecce, Italy, IT
-placeInfo=Lecce, Italy, IT|3174953
+placeDisplayName=Milan, Italy, IT
+placeInfo=Milan, Italy, IT|3173435
 provider=bbcukmet
 
 [Containments][2][Applets][7][Applets][17]
@@ -370,6 +370,7 @@ global=Meta+Z
 
 [Containments][30]
 ItemGeometries-1422x800=
+ItemGeometries-2560x1440=
 ItemGeometriesHorizontal=
 activityId=34c22c79-97c7-4f74-ae5c-9ef014203dc1
 formfactor=0
@@ -384,7 +385,7 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][30][Wallpaper][org.kde.image][General]
-DarkLightScheduleState=AAAAAQAAAAgAAAGhEMNYQAAAAAAAAAGhD5U4gAAAAaEPliLgAAAAAQAAAaER8XgAAAABoRHyYmAAAAGhFem0QAAAAAAAAAGhFLuUgAAAAaEUvH7gAAAAAQAAAaEXF9QAAAABoRcYvmAAAAGhGxAQQAAAAAAAAAGhGeHwgAAAAaEZ4trgAAAAAQAAAaEcPjAAAAABoRw/GmAAAAGhIDZsQAAAAAAAAAGhHwhMgAAAAaEfCTbgAAAAAQAAAaEhZIwAAAABoSFldmAAAAGhJVzIQAAAAAAAAAGhJC6ogAAAAaEkL5LgAAAAAQAAAaEmiugAAAABoSaL0mAAAAGhKoMkQAAAAAAAAAGhKVUEgAAAAaEpVe7gAAAAAQAAAaErsUQAAAABoSuyLmAAAAGhL6mAQAAAAAAAAAGhLntggAAAAaEufErgAAAAAQAAAaEw16AAAAABoTDYimAAAAGhNM/cQAAAAAAAAAGhM6G8gAAAAaEzoqbgAAAAAQAAAaE1/fwAAAABoTX+5mA=
+DarkLightScheduleState=AAAAAQAAAAgAAAGhYykYQAAAAAAAAAGhYfr4gAAAAaFh++LgAAAAAQAAAaFkVzgAAAABoWRYImAAAAGhaE90QAAAAAAAAAGhZyFUgAAAAaFnIj7gAAAAAQAAAaFpfZQAAAABoWl+fmAAAAGhbXXQQAAAAAAAAAGhbEewgAAAAaFsSJrgAAAAAQAAAaFuo/AAAAABoW6k2mAAAAGhctMawAAAAAAAAAGhcaT7AAAAAaFxpeVgAAAAAQAAAaF0ATqAAAABoXQCJOAAAAGhd/l2wAAAAAAAAAGhdstXAAAAAaF2zEFgAAAAAQAAAaF5J5aAAAABoXkogOAAAAGhfR/SwAAAAAAAAAGhe/GzAAAAAaF78p1gAAAAAQAAAaF+TfKAAAABoX5O3OAAAAGhgkYuwAAAAAAAAAGhgRgPAAAAAaGBGPlgAAAAAQAAAaGDdE6AAAABoYN1OOAAAAGhh2yKwAAAAAAAAAGhhj5rAAAAAaGGP1VgAAAAAQAAAaGImqqAAAABoYiblOA=
 DynamicMode=1
 Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
@@ -405,6 +406,7 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][31][Wallpaper][org.kde.image][General]
+DarkLightScheduleState=AAAAAQAAAAgAAAGhYykYQAAAAAAAAAGhYfr4gAAAAaFh++LgAAAAAQAAAaFkVzgAAAABoWRYImAAAAGhaE90QAAAAAAAAAGhZyFUgAAAAaFnIj7gAAAAAQAAAaFpfZQAAAABoWl+fmAAAAGhbXXQQAAAAAAAAAGhbEewgAAAAaFsSJrgAAAAAQAAAaFuo/AAAAABoW6k2mAAAAGhctMawAAAAAAAAAGhcaT7AAAAAaFxpeVgAAAAAQAAAaF0ATqAAAABoXQCJOAAAAGhd/l2wAAAAAAAAAGhdstXAAAAAaF2zEFgAAAAAQAAAaF5J5aAAAABoXkogOAAAAGhfR/SwAAAAAAAAAGhe/GzAAAAAaF78p1gAAAAAQAAAaF+TfKAAAABoX5O3OAAAAGhgkYuwAAAAAAAAAGhgRgPAAAAAaGBGPlgAAAAAQAAAaGDdE6AAAABoYN1OOAAAAGhh2yKwAAAAAAAAAGhhj5rAAAAAaGGP1VgAAAAAQAAAaGImqqAAAABoYiblOA=
 DynamicMode=1
 Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/

@@ -19,7 +19,7 @@ Switch to Next Keyboard Layout=Meta+Ctrl+Return
 AboutApp=
 AboutKDE=
 Activate Next Tab=Ctrl+PgDown; Ctrl+]
-Activate Previous Tab=Ctrl+PgUp; Ctrl+[
+Activate Previous Tab=Ctrl+[; Ctrl+PgUp
 ActualSize=Ctrl+0
 AddBookmark=Ctrl+B
 Back=Back; Alt+Left
@@ -49,14 +49,14 @@ FindPrev=Alt+F3
 FitToHeight=
 FitToPage=
 FitToWidth=
-Forward=Alt+Right; Forward
+Forward=Forward; Alt+Right
 ForwardWord=Ctrl+Right
 FullScreen=Ctrl+Shift+F
 Goto=
 GotoLine=Ctrl+G
 GotoPage=
 Help=
-Home=Alt+Home; Home Page
+Home=Home Page; Alt+Home
 KeyBindings=Meta+/; Ctrl+Alt+,
 Mail=
 MoveToTrash=Del
@@ -67,7 +67,7 @@ Open=Ctrl+O
 OpenContextMenu=Menu; Shift+F10
 OpenMainMenu=F10
 OpenRecent=
-Paste=Ctrl+V; Shift+Ins
+Paste=Shift+Ins; Ctrl+V
 Paste Selection=Ctrl+Shift+Ins
 Preferences=Ctrl+Shift+,
 PrevCompletion=Ctrl+Up
@@ -75,8 +75,8 @@ Print=Ctrl+P
 PrintPreview=
 Prior=PgUp
 Quit=Ctrl+Q
-Redo=Ctrl+Y; Ctrl+Shift+Z
-Reload=Refresh; F5
+Redo=Ctrl+Shift+Z; Ctrl+Y
+Reload=F5; Refresh
 RenameFile=F2
 Replace=Ctrl+R
 ReportBug=
@@ -86,7 +86,7 @@ RotateUp=Up
 Save=Ctrl+S
 SaveAs=Ctrl+Shift+S
 SelectAll=Ctrl+A
-ShowHideHiddenFiles=Ctrl+H; Alt+.
+ShowHideHiddenFiles=Alt+.; Ctrl+H
 ShowMenubar=Ctrl+M
 ShowStatusbar=
 ShowToolbar=
@@ -147,10 +147,10 @@ new-window=
 Toggle Screen Reader On and Off=
 
 [kmix][Global Shortcuts]
-decrease_microphone_volume=Meta+Volume Down; Microphone Volume Down
+decrease_microphone_volume=Microphone Volume Down; Meta+Volume Down
 decrease_volume=Volume Down
 decrease_volume_small=Shift+Volume Down
-increase_microphone_volume=Microphone Volume Up; Meta+Volume Up
+increase_microphone_volume=Meta+Volume Up; Microphone Volume Up
 increase_volume=Volume Up
 increase_volume_small=Shift+Volume Up
 mic_mute=Microphone Mute; Meta+Volume Mute
@@ -158,7 +158,7 @@ mute=Volume Mute
 
 [ksmserver][Global Shortcuts]
 Halt Without Confirmation=
-Lock Session=Screensaver; Meta+L
+Lock Session=Meta+L; Screensaver
 Log Out=Ctrl+Alt+Del
 Log Out Without Confirmation=
 LogOut=
@@ -168,15 +168,15 @@ Shut Down=Meta+J
 
 [kwin][Global Shortcuts]
 Activate Window Demanding Attention=Meta+Ctrl+A
-ClearLastMouseMark=
-ClearMouseMarks=Ctrl+Alt+Shift+Del
+ClearLastMouseMark=Ctrl+Alt+Shift+Backspace
+ClearMouseMarks=Meta+Ctrl+Alt+Shift+Backspace
 Cube=
 Cycle Overview=
 Cycle Overview Opposite=
 Decrease Opacity=
 Edit Tiles=
 Expose=Meta
-ExposeAll=Meta+F2; Meta+E
+ExposeAll=Meta+E; Meta+F2
 ExposeClass=
 ExposeClassCurrentDesktop=
 Grid View=Meta+F3; Meta+I
@@ -196,18 +196,18 @@ KrohnkiteFocusUp=
 KrohnkiteGrowHeight=Meta++; Meta+Shift+PgUp
 KrohnkiteIncrease=
 KrohnkiteMonocleLayout=
-KrohnkiteNextLayout=Meta+Shift+F12; Meta+Shift+Del
-KrohnkitePreviousLayout=Meta+Shift+F11; Meta+Shift+Backspace
+KrohnkiteNextLayout=Meta+Shift+Del; Meta+Shift+F12
+KrohnkitePreviousLayout=Meta+Shift+Backspace; Meta+Shift+F11
 KrohnkiteQuarterLayout=
-KrohnkiteRotate=Meta+Shift+Space; Meta+[
+KrohnkiteRotate=Meta+[; Meta+Shift+Space
 KrohnkiteRotatePart=
-KrohnkiteSetMaster=Meta+;; Meta+Shift+Return
+KrohnkiteSetMaster=Meta+Shift+Return; Meta+;
 KrohnkiteShiftDown=Meta+Shift+Down
 KrohnkiteShiftLeft=Meta+Shift+Left
 KrohnkiteShiftRight=Meta+Shift+Right
 KrohnkiteShiftUp=Meta+Shift+Up
 KrohnkiteShrinkHeight=Meta+Shift+PgDown; Meta+_
-KrohnkiteShrinkWidth=Meta+Shift+Home; Meta+-
+KrohnkiteShrinkWidth=Meta+-; Meta+Shift+Home
 KrohnkiteSpiralLayout=Meta+Shift+F1
 KrohnkiteSpreadLayout=
 KrohnkiteStackedLayout=
@@ -225,7 +225,7 @@ MoveZoomDown=
 MoveZoomLeft=
 MoveZoomRight=
 MoveZoomUp=
-Overview=Meta+Menu; Meta+F1; Meta+N
+Overview=Meta+Menu; Meta+N; Meta+F1
 Setup Window Shortcut=
 Show Desktop=Meta+D
 Switch One Desktop Down=Meta+Ctrl+Down
@@ -382,11 +382,11 @@ mediavolumeup=
 nextmedia=Media Next; Alt+Volume Up
 pausemedia=Media Pause
 playmedia=
-playpausemedia=Ctrl+Alt+Return; Media Play
-previousmedia=Media Previous; Alt+Volume Down
+playpausemedia=Media Play; Ctrl+Alt+Return
+previousmedia=Alt+Volume Down; Media Previous
 seekbackwardmedia=Media Rewind; Ctrl+Shift+Volume Down
 seekbackwardmedialong=Ctrl+Volume Down
-seekforwardmedia=Ctrl+Shift+Volume Up; Media Fast Forward
+seekforwardmedia=Media Fast Forward; Ctrl+Shift+Volume Up
 seekforwardmedialong=Ctrl+Volume Up
 stopmedia=Media Stop
 
@@ -411,11 +411,11 @@ _launch=Meta+F
 [org.kde.konsole.desktop][Global Shortcuts]
 NewTab=
 NewWindow=
-_launch=Meta+K; Ctrl+Alt+T
+_launch=Ctrl+Alt+T; Meta+K
 
 [org.kde.krunner.desktop][Global Shortcuts]
 RunClipboard=Alt+Shift+F2
-_launch=Meta+Space; Search; Meta+H; Alt+F2; Meta+Return
+_launch=Meta+Return; Alt+F2; Meta+Space; Meta+H; Search
 
 [org.kde.kscreen.desktop][Global Shortcuts]
 ShowOSD=Display
@@ -444,7 +444,7 @@ _launch=Print; Meta+A
 [org.kde.touchpadshortcuts.desktop][Global Shortcuts]
 DisableTouchpad=Touchpad Off
 EnableTouchpad=Touchpad On
-ToggleTouchpad=Meta+Ctrl+Zenkaku Hankaku; Touchpad Toggle; Meta+Ctrl+Touchpad Toggle
+ToggleTouchpad=Meta+Ctrl+Touchpad Toggle; Touchpad Toggle; Meta+Ctrl+Zenkaku Hankaku
 
 [org.speedcrunch.SpeedCrunch.desktop][Global Shortcuts]
 _launch=Meta+Q
@@ -500,7 +500,7 @@ switch to previous activity=
 toggle do not disturb=Meta+X
 
 [systemsettings.desktop][Global Shortcuts]
-_launch=Meta+S; Tools
+_launch=Tools; Meta+S
 kcm-kscreen=
 kcm-lookandfeel=
 kcm-powerdevilprofilesconfig=
