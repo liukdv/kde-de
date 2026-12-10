@@ -133,7 +133,7 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][2][Applets][47][Configuration][General]
-history=#6c449e,#827d7a,#6e6663,#726867,#716866,#736c67,#ff6e61,#dc14d0,#24405a
+history=#c72323,#e5a8a9,#f9fafb,#d45d5d,#e6f5f7,#f3fafb,#89c7ea,#6c449e,#827d7a
 
 [Containments][2][Applets][5]
 immutability=1
@@ -160,9 +160,10 @@ popupHeight=567
 popupWidth=588
 
 [Containments][2][Applets][55][Configuration][General]
-cursorPosition=589
+cursorPosition=545
 fontSize=10
 noteId=6bfc5128-7e1f-4599-bee0-fe85397716
+scrollY=4158
 
 [Containments][2][Applets][56]
 immutability=1
@@ -173,10 +174,10 @@ popupHeight=567
 popupWidth=587
 
 [Containments][2][Applets][56][Configuration][General]
-cursorPosition=161
+cursorPosition=1579
 fontSize=10
 noteId=3db94cd1-414d-4623-ba17-635ed8f716
-scrollY=1435
+scrollY=11934
 
 [Containments][2][Applets][58]
 immutability=1
