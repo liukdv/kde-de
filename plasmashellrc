@@ -11,6 +11,7 @@ floatingApplets=1
 panelLengthMode=0
 panelOpacity=0
 panelVisibility=1
+shell=org.kde.plasma.desktop
 
 [PlasmaViews][Panel 2][Defaults]
 thickness=45

@@ -7,7 +7,7 @@ RightButton;NoModifier=org.kde.contextmenu
 [Containments][1]
 ItemGeometries-1024x768=Applet-46:752,496,272,272,0;
 ItemGeometries-1080x1920=Applet-46:800,1648,272,272,0;
-ItemGeometries-1707x1067=Applet-46:1696,944,272,272,0;
+ItemGeometries-1707x1067=
 ItemGeometries-1920x1080=Applet-46:1648,816,272,256,0;
 ItemGeometries-1969x1231=Applet-46:1696,944,272,272,0;
 ItemGeometries-2048x1280=Applet-46:1712,944,272,272,0;
@@ -28,9 +28,9 @@ DialogHeight=1039
 DialogWidth=1024
 
 [Containments][1][Wallpaper][org.kde.image][General]
-DarkLightScheduleState=AAAAAQAAAAgAAAGhoSxWwAAAAAAAAAGhn/43AAAAAaGf/yFgAAAAAQAAAaGiWnaAAAABoaJbYOAAAAGhplKywAAAAAAAAAGhpSSTAAAAAaGlJX1gAAAAAQAAAaGngNKAAAABoaeBvOAAAAGhq3kOwAAAAAAAAAGhqkrvAAAAAaGqS9lgAAAAAQAAAaGspy6AAAABoayoGOAAAAGhsJ9qwAAAAAAAAAGhr3FLAAAAAaGvcjVgAAAAAQAAAaGxzYqAAAABobHOdOAAAAGhtcXGwAAAAAAAAAGhtJenAAAAAaG0mJFgAAAAAQAAAaG28+aAAAABobb00OAAAAGhuuwiwAAAAAAAAAGhub4DAAAAAaG5vu1gAAAAAQAAAaG8GkKAAAABobwbLOAAAAGhwBJ+wAAAAAAAAAGhvuRfAAAAAaG+5UlgAAAAAQAAAaHBQJ6AAAABocFBiOAAAAGhxTjawAAAAAAAAAGhxAq7AAAAAaHEC6VgAAAAAQAAAaHGZvqAAAABocZn5OA=
+DarkLightScheduleState=AAAAAQAAAAgAAAGikxvDgAAAAAAAAAGikdIsgAAAAaKR0xbgAAAAAQAAAaKUZVqAAAABopRmROAAAAGimEIfgAAAAAAAAAGilviIgAAAAaKW+XLgAAAAAQAAAaKZi7aAAAABopmMoOAAAAGinWh7gAAAAAAAAAGinB7kgAAAAaKcH87gAAAAAQAAAaKeshKAAAABop6y/OAAAAGioo7XgAAAAAAAAAGioUVAgAAAAaKhRirgAAAAAQAAAaKj2G6AAAABoqPZWOAAAAGip7UzgAAAAAAAAAGipmucgAAAAaKmbIbgAAAAAQAAAaKo/sqAAAABoqj/tOAAAAGirNuPgAAAAAAAAAGiq5H4gAAAAaKrkuLgAAAAAQAAAaKuJSaAAAABoq4mEOAAAAGisgHrgAAAAAAAAAGisLhUgAAAAaKwuT7gAAAAAQAAAaKzS4KAAAABorNMbOAAAAGityhHgAAAAAAAAAGitd6wgAAAAaK135rgAAAAAQAAAaK4cd6AAAABorhyyOA=
 DynamicMode=1
-Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
+Image=file:///nix/store/25b06h6ww3x9pbj28pgr4d7ck9ixby5h-plasma-workspace-wallpapers-6.8.4/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [Containments][2]
@@ -160,10 +160,9 @@ popupHeight=567
 popupWidth=588
 
 [Containments][2][Applets][55][Configuration][General]
-cursorPosition=545
+cursorPosition=302
 fontSize=10
 noteId=6bfc5128-7e1f-4599-bee0-fe85397716
-scrollY=4158
 
 [Containments][2][Applets][56]
 immutability=1
@@ -236,7 +235,7 @@ totalSensors=["cpu/all/usage"]
 activityId=
 formfactor=0
 immutability=1
-lastScreen=-1
+lastScreen=0
 location=0
 plugin=org.kde.plasma.systemtray
 popupHeight=443
@@ -260,7 +259,7 @@ immutability=1
 plugin=org.kde.plasma.notifications
 
 [Containments][2][Applets][7][Applets][12][Shortcuts]
-global=Meta+`
+global=Meta+Ctrl+X
 
 [Containments][2][Applets][7][Applets][13]
 immutability=1
@@ -271,6 +270,7 @@ immutability=1
 plugin=org.kde.plasma.volume
 
 [Containments][2][Applets][7][Applets][14][Configuration][General]
+currentTab=streams
 migrated=true
 
 [Containments][2][Applets][7][Applets][15]
@@ -341,6 +341,10 @@ global=Alt+Media Play
 immutability=1
 plugin=org.kde.kdeconnect
 
+[Containments][2][Applets][7][Applets][61]
+immutability=1
+plugin=org.kde.plasma.dwellclicker
+
 [Containments][2][Applets][7][Applets][8][Configuration]
 PreloadWeight=42
 
@@ -352,16 +356,16 @@ plugin=org.kde.plasma.clipboard
 global=Ctrl+Alt+Up
 
 [Containments][2][Applets][7][ConfigDialog]
-DialogHeight=630
-DialogWidth=854
+DialogHeight=924
+DialogWidth=1613
 
 [Containments][2][Applets][7][General]
 disabledStatusNotifiers=blueman
-extraItems=org.kde.plasma.cameraindicator,org.kde.plasma.keyboardindicator,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.networkmanagement,org.kde.plasma.battery,org.kde.plasma.clipboard,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.trash,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.kdeconnect
+extraItems=org.kde.plasma.cameraindicator,org.kde.plasma.keyboardindicator,org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.networkmanagement,org.kde.plasma.battery,org.kde.plasma.clipboard,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.trash,org.kde.plasma.printmanager,org.kde.plasma.keyboardlayout,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.kdeconnect,org.kde.plasma.dwellclicker,org.kde.plasma.notifications
 hiddenItems=org.kde.plasma.trash,org.kde.plasma.printmanager
 iconSpacing=1
-knownItems=org.kde.plasma.manage-inputmethod,org.kde.plasma.clipboard,org.kde.plasma.cameraindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.bluetooth,org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.plasma.brightness,org.kde.plasma.volume,org.kde.plasma.battery,org.kde.plasma.networkmanagement,org.kde.plasma.weather,org.kde.plasma.keyboardindicator,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.kdeconnect
-shownItems=org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.networkmanagement,org.kde.plasma.battery,org.kde.plasma.clipboard,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.mediacontroller,org.kde.plasma.notifications
+knownItems=org.kde.plasma.manage-inputmethod,org.kde.plasma.clipboard,org.kde.plasma.cameraindicator,org.kde.plasma.keyboardlayout,org.kde.plasma.bluetooth,org.kde.plasma.notifications,org.kde.plasma.devicenotifier,org.kde.plasma.mediacontroller,org.kde.plasma.brightness,org.kde.plasma.volume,org.kde.plasma.battery,org.kde.plasma.networkmanagement,org.kde.plasma.weather,org.kde.plasma.keyboardindicator,org.kde.plasma.printmanager,org.kde.kscreen,org.kde.kdeconnect,org.kde.plasma.dwellclicker,org.kde.merkuro.contact.applet
+shownItems=org.kde.plasma.volume,org.kde.plasma.bluetooth,org.kde.plasma.brightness,org.kde.plasma.networkmanagement,org.kde.plasma.battery,org.kde.plasma.clipboard,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.keyboardlayout,org.kde.plasma.mediacontroller
 
 [Containments][2][General]
 AppletOrder=3;4;5;59;58;47;55;7;29;56;20;21
@@ -371,7 +375,9 @@ global=Meta+Z
 
 [Containments][30]
 ItemGeometries-1422x800=
+ItemGeometries-1920x1080=
 ItemGeometries-2560x1440=
+ItemGeometries-3440x1440=
 ItemGeometriesHorizontal=
 activityId=34c22c79-97c7-4f74-ae5c-9ef014203dc1
 formfactor=0
@@ -386,13 +392,15 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][30][Wallpaper][org.kde.image][General]
-DarkLightScheduleState=AAAAAQAAAAgAAAGhgkYuwAAAAAAAAAGhgRgPAAAAAaGBGPlgAAAAAQAAAaGDdE6AAAABoYN1OOAAAAGhh2yKwAAAAAAAAAGhhj5rAAAAAaGGP1VgAAAAAQAAAaGImqqAAAABoYiblOAAAAGhjJLmwAAAAAAAAAGhi2THAAAAAaGLZbFgAAAAAQAAAaGNwQaAAAABoY3B8OAAAAGhkblCwAAAAAAAAAGhkIsjAAAAAaGQjA1gAAAAAQAAAaGS52KAAAABoZLoTOAAAAGhlt+ewAAAAAAAAAGhlbF/AAAAAaGVsmlgAAAAAQAAAaGYDb6AAAABoZgOqOAAAAGhnAX6wAAAAAAAAAGhmtfbAAAAAaGa2MVgAAAAAQAAAaGdNBqAAAABoZ01BOAAAAGhoSxWwAAAAAAAAAGhn/43AAAAAaGf/yFgAAAAAQAAAaGiWnaAAAABoaJbYOAAAAGhplKywAAAAAAAAAGhpSSTAAAAAaGlJX1gAAAAAQAAAaGngNKAAAABoaeBvOA=
+DarkLightScheduleState=AAAAAQAAAAgAAAGikxvDgAAAAAAAAAGikdIsgAAAAaKR0xbgAAAAAQAAAaKUZVqAAAABopRmROAAAAGimEIfgAAAAAAAAAGilviIgAAAAaKW+XLgAAAAAQAAAaKZi7aAAAABopmMoOAAAAGinWh7gAAAAAAAAAGinB7kgAAAAaKcH87gAAAAAQAAAaKeshKAAAABop6y/OAAAAGioo7XgAAAAAAAAAGioUVAgAAAAaKhRirgAAAAAQAAAaKj2G6AAAABoqPZWOAAAAGip7UzgAAAAAAAAAGipmucgAAAAaKmbIbgAAAAAQAAAaKo/sqAAAABoqj/tOAAAAGirNuPgAAAAAAAAAGiq5H4gAAAAaKrkuLgAAAAAQAAAaKuJSaAAAABoq4mEOAAAAGisgHrgAAAAAAAAAGisLhUgAAAAaKwuT7gAAAAAQAAAaKzS4KAAAABorNMbOAAAAGityhHgAAAAAAAAAGitd6wgAAAAaK135rgAAAAAQAAAaK4cd6AAAABorhyyOA=
 DynamicMode=1
-Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
+Image=file:///nix/store/25b06h6ww3x9pbj28pgr4d7ck9ixby5h-plasma-workspace-wallpapers-6.8.4/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [Containments][31]
 ItemGeometries-1080x1920=
+ItemGeometries-1920x1080=
+ItemGeometriesHorizontal=
 ItemGeometriesVertical=
 activityId=34c22c79-97c7-4f74-ae5c-9ef014203dc1
 formfactor=0
@@ -407,9 +415,9 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][31][Wallpaper][org.kde.image][General]
-DarkLightScheduleState=AAAAAQAAAAgAAAGhgkYuwAAAAAAAAAGhgRgPAAAAAaGBGPlgAAAAAQAAAaGDdE6AAAABoYN1OOAAAAGhh2yKwAAAAAAAAAGhhj5rAAAAAaGGP1VgAAAAAQAAAaGImqqAAAABoYiblOAAAAGhjJLmwAAAAAAAAAGhi2THAAAAAaGLZbFgAAAAAQAAAaGNwQaAAAABoY3B8OAAAAGhkblCwAAAAAAAAAGhkIsjAAAAAaGQjA1gAAAAAQAAAaGS52KAAAABoZLoTOAAAAGhlt+ewAAAAAAAAAGhlbF/AAAAAaGVsmlgAAAAAQAAAaGYDb6AAAABoZgOqOAAAAGhnAX6wAAAAAAAAAGhmtfbAAAAAaGa2MVgAAAAAQAAAaGdNBqAAAABoZ01BOAAAAGhoSxWwAAAAAAAAAGhn/43AAAAAaGf/yFgAAAAAQAAAaGiWnaAAAABoaJbYOAAAAGhplKywAAAAAAAAAGhpSSTAAAAAaGlJX1gAAAAAQAAAaGngNKAAAABoaeBvOA=
+DarkLightScheduleState=AAAAAQAAAAgAAAGieVv3gAAAAAAAAAGieBJggAAAAaJ4E0rgAAAAAQAAAaJ6pY6AAAABonqmeOAAAAGifoJTgAAAAAAAAAGifTi8gAAAAaJ9OabgAAAAAQAAAaJ/y+qAAAABon/M1OAAAAGig6ivgAAAAAAAAAGigl8YgAAAAaKCYALgAAAAAQAAAaKE8kaAAAABooTzMOAAAAGiiM8LgAAAAAAAAAGih4V0gAAAAaKHhl7gAAAAAQAAAaKKGKKAAAABoooZjOAAAAGijfVngAAAAAAAAAGijKvQgAAAAaKMrLrgAAAAAQAAAaKPPv6AAAABoo8/6OAAAAGikxvDgAAAAAAAAAGikdIsgAAAAaKR0xbgAAAAAQAAAaKUZVqAAAABopRmROAAAAGimEIfgAAAAAAAAAGilviIgAAAAaKW+XLgAAAAAQAAAaKZi7aAAAABopmMoOAAAAGinWh7gAAAAAAAAAGinB7kgAAAAaKcH87gAAAAAQAAAaKeshKAAAABop6y/OA=
 DynamicMode=1
-Image=file:///nix/store/wh476k5129vjz91mfw8chym3pjmkiyrc-plasma-workspace-wallpapers-6.6.6/share/wallpapers/Orionids/#day-night
+Image=file:///nix/store/25b06h6ww3x9pbj28pgr4d7ck9ixby5h-plasma-workspace-wallpapers-6.8.4/share/wallpapers/Orionids/#day-night
 SlidePaths=/nix/store/vikq2n1i3jczwp4pi1mc980jbl3snw8v-breeze-6.5.4/share/wallpapers/,/run/current-system/sw/share/wallpapers/
 
 [ScreenMapping]
